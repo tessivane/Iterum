@@ -14,7 +14,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // To switch the live site back to Iterum, change this one word to 'iterum'.
-const DEFAULT_SITE = 'dnplay';
+const DEFAULT_SITE = 'iterum';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const site = process.argv[2] ?? process.env.SITE ?? DEFAULT_SITE;
